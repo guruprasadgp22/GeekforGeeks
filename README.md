@@ -6,10 +6,10 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 
 | Difficulty | Count |
 |------------|-------|
-| Easy | 4 |
+| Easy | 5 |
 | Medium | 8 |
 | Hard | 2 |
-| **Total** | **14** |
+| **Total** | **15** |
 
 ## Solutions
 
@@ -29,3 +29,4 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | 12 | [Range Vowel Count Queries Static](https://www.geeksforgeeks.org/problems/range-vowel-count-queries-static/1) | Medium | [Solution](Medium/range-vowel-count-queries-static.java) |
 | 13 | [Count Number Of Edges In An Undirected Graph](https://www.geeksforgeeks.org/problems/count-number-of-edges-in-an-undirected-graph/1) | Easy | [Solution](Easy/count-number-of-edges-in-an-undirected-graph.java) |
 | 14 | [Count Number Of Edges In An Undirected Graph](https://www.geeksforgeeks.org/problems/count-number-of-edges-in-an-undirected-graph/1) | Easy | [Solution](Easy/count-number-of-edges-in-an-undirected-graph.java) |
+| 15 | [Path Exists](https://www.geeksforgeeks.org/problems/path-exists/1) | Easy | [Solution](Easy/path-exists.java) |
