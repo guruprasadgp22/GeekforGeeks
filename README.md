@@ -6,10 +6,10 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 
 | Difficulty | Count |
 |------------|-------|
-| Easy | 5 |
+| Easy | 6 |
 | Medium | 8 |
 | Hard | 2 |
-| **Total** | **15** |
+| **Total** | **16** |
 
 ## Solutions
 
@@ -30,3 +30,4 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | 13 | [Count Number Of Edges In An Undirected Graph](https://www.geeksforgeeks.org/problems/count-number-of-edges-in-an-undirected-graph/1) | Easy | [Solution](Easy/count-number-of-edges-in-an-undirected-graph.java) |
 | 14 | [Count Number Of Edges In An Undirected Graph](https://www.geeksforgeeks.org/problems/count-number-of-edges-in-an-undirected-graph/1) | Easy | [Solution](Easy/count-number-of-edges-in-an-undirected-graph.java) |
 | 15 | [Path Exists](https://www.geeksforgeeks.org/problems/path-exists/1) | Easy | [Solution](Easy/path-exists.java) |
+| 16 | [Minimum Number Of Edges Between Two Vertices](https://www.geeksforgeeks.org/problems/minimum-number-of-edges-between-two-vertices/1) | Easy | [Solution](Easy/minimum-number-of-edges-between-two-vertices.java) |
