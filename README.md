@@ -7,9 +7,9 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | Difficulty | Count |
 |------------|-------|
 | Easy | 6 |
-| Medium | 9 |
+| Medium | 10 |
 | Hard | 2 |
-| **Total** | **17** |
+| **Total** | **18** |
 
 ## Solutions
 
@@ -32,3 +32,4 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | 15 | [Path Exists](https://www.geeksforgeeks.org/problems/path-exists/1) | Easy | [Solution](Easy/path-exists.java) |
 | 16 | [Minimum Number Of Edges Between Two Vertices](https://www.geeksforgeeks.org/problems/minimum-number-of-edges-between-two-vertices/1) | Easy | [Solution](Easy/minimum-number-of-edges-between-two-vertices.java) |
 | 17 | [Possible Paths Between 2 Vertices 1587115620](https://www.geeksforgeeks.org/problems/possible-paths-between-2-vertices-1587115620/1) | Medium | [Solution](Medium/possible-paths-between-2-vertices-1587115620.java) |
+| 18 | [Possible Paths Between 2 Vertices 1587115620](https://www.geeksforgeeks.org/problems/possible-paths-between-2-vertices-1587115620/1) | Medium | [Solution](Medium/possible-paths-between-2-vertices-1587115620.java) |
