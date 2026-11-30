@@ -8,8 +8,8 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 |------------|-------|
 | Easy | 6 |
 | Medium | 10 |
-| Hard | 2 |
-| **Total** | **18** |
+| Hard | 3 |
+| **Total** | **19** |
 
 ## Solutions
 
@@ -33,3 +33,4 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | 16 | [Minimum Number Of Edges Between Two Vertices](https://www.geeksforgeeks.org/problems/minimum-number-of-edges-between-two-vertices/1) | Easy | [Solution](Easy/minimum-number-of-edges-between-two-vertices.java) |
 | 17 | [Possible Paths Between 2 Vertices 1587115620](https://www.geeksforgeeks.org/problems/possible-paths-between-2-vertices-1587115620/1) | Medium | [Solution](Medium/possible-paths-between-2-vertices-1587115620.java) |
 | 18 | [Possible Paths Between 2 Vertices 1587115620](https://www.geeksforgeeks.org/problems/possible-paths-between-2-vertices-1587115620/1) | Medium | [Solution](Medium/possible-paths-between-2-vertices-1587115620.java) |
+| 19 | [Smallest Window In A String Containing All The Characters Of Another String 1587115621](https://www.geeksforgeeks.org/problems/smallest-window-in-a-string-containing-all-the-characters-of-another-string-1587115621/1) | Hard | [Solution](Hard/smallest-window-in-a-string-containing-all-the-characters-of-another-string-1587115621.java) |
