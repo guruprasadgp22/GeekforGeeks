@@ -6,10 +6,10 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 
 | Difficulty | Count |
 |------------|-------|
-| Easy | 6 |
+| Easy | 7 |
 | Medium | 10 |
 | Hard | 3 |
-| **Total** | **19** |
+| **Total** | **20** |
 
 ## Solutions
 
@@ -34,3 +34,4 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | 17 | [Possible Paths Between 2 Vertices 1587115620](https://www.geeksforgeeks.org/problems/possible-paths-between-2-vertices-1587115620/1) | Medium | [Solution](Medium/possible-paths-between-2-vertices-1587115620.java) |
 | 18 | [Possible Paths Between 2 Vertices 1587115620](https://www.geeksforgeeks.org/problems/possible-paths-between-2-vertices-1587115620/1) | Medium | [Solution](Medium/possible-paths-between-2-vertices-1587115620.java) |
 | 19 | [Smallest Window In A String Containing All The Characters Of Another String 1587115621](https://www.geeksforgeeks.org/problems/smallest-window-in-a-string-containing-all-the-characters-of-another-string-1587115621/1) | Hard | [Solution](Hard/smallest-window-in-a-string-containing-all-the-characters-of-another-string-1587115621.java) |
+| 20 | [Decimal Equivalent Of Binary Linked List](https://www.geeksforgeeks.org/problems/decimal-equivalent-of-binary-linked-list/1) | Easy | [Solution](Easy/decimal-equivalent-of-binary-linked-list.java) |
