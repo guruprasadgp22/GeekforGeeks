@@ -7,9 +7,9 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | Difficulty | Count |
 |------------|-------|
 | Easy | 7 |
-| Medium | 12 |
+| Medium | 13 |
 | Hard | 3 |
-| **Total** | **22** |
+| **Total** | **23** |
 
 ## Solutions
 
@@ -37,3 +37,4 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | 20 | [Decimal Equivalent Of Binary Linked List](https://www.geeksforgeeks.org/problems/decimal-equivalent-of-binary-linked-list/1) | Easy | [Solution](Easy/decimal-equivalent-of-binary-linked-list.java) |
 | 21 | [Spirally Traversing A Matrix 1587115621](https://www.geeksforgeeks.org/problems/spirally-traversing-a-matrix-1587115621/1) | Medium | [Solution](Medium/spirally-traversing-a-matrix-1587115621.java) |
 | 22 | [Diagonal Morning Assembly0028](https://www.geeksforgeeks.org/problems/diagonal-morning-assembly0028/1?page=22&company=Microsoft&sortBy=submissions) | Medium | [Solution](Medium/diagonal-morning-assembly0028.java) |
+| 23 | [Detect Cycle In An Undirected Graph](https://www.geeksforgeeks.org/problems/detect-cycle-in-an-undirected-graph/1) | Medium | [Solution](Medium/detect-cycle-in-an-undirected-graph.java) |
