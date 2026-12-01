@@ -7,9 +7,9 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | Difficulty | Count |
 |------------|-------|
 | Easy | 7 |
-| Medium | 11 |
+| Medium | 12 |
 | Hard | 3 |
-| **Total** | **21** |
+| **Total** | **22** |
 
 ## Solutions
 
@@ -36,3 +36,4 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | 19 | [Smallest Window In A String Containing All The Characters Of Another String 1587115621](https://www.geeksforgeeks.org/problems/smallest-window-in-a-string-containing-all-the-characters-of-another-string-1587115621/1) | Hard | [Solution](Hard/smallest-window-in-a-string-containing-all-the-characters-of-another-string-1587115621.java) |
 | 20 | [Decimal Equivalent Of Binary Linked List](https://www.geeksforgeeks.org/problems/decimal-equivalent-of-binary-linked-list/1) | Easy | [Solution](Easy/decimal-equivalent-of-binary-linked-list.java) |
 | 21 | [Spirally Traversing A Matrix 1587115621](https://www.geeksforgeeks.org/problems/spirally-traversing-a-matrix-1587115621/1) | Medium | [Solution](Medium/spirally-traversing-a-matrix-1587115621.java) |
+| 22 | [Diagonal Morning Assembly0028](https://www.geeksforgeeks.org/problems/diagonal-morning-assembly0028/1?page=22&company=Microsoft&sortBy=submissions) | Medium | [Solution](Medium/diagonal-morning-assembly0028.java) |
