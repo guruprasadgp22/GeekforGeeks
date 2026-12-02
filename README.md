@@ -7,9 +7,9 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | Difficulty | Count |
 |------------|-------|
 | Easy | 7 |
-| Medium | 14 |
+| Medium | 15 |
 | Hard | 3 |
-| **Total** | **24** |
+| **Total** | **25** |
 
 ## Solutions
 
@@ -39,3 +39,4 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | 22 | [Diagonal Morning Assembly0028](https://www.geeksforgeeks.org/problems/diagonal-morning-assembly0028/1?page=22&company=Microsoft&sortBy=submissions) | Medium | [Solution](Medium/diagonal-morning-assembly0028.java) |
 | 23 | [Detect Cycle In An Undirected Graph](https://www.geeksforgeeks.org/problems/detect-cycle-in-an-undirected-graph/1) | Medium | [Solution](Medium/detect-cycle-in-an-undirected-graph.java) |
 | 24 | [Print Matrix In Diagonal Pattern](https://www.geeksforgeeks.org/problems/print-matrix-in-diagonal-pattern/1) | Medium | [Solution](Medium/print-matrix-in-diagonal-pattern.java) |
+| 25 | [Bipartite Graph](https://www.geeksforgeeks.org/problems/bipartite-graph/1) | Medium | [Solution](Medium/bipartite-graph.java) |
