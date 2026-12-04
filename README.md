@@ -7,9 +7,9 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | Difficulty | Count |
 |------------|-------|
 | Easy | 7 |
-| Medium | 16 |
+| Medium | 17 |
 | Hard | 3 |
-| **Total** | **26** |
+| **Total** | **27** |
 
 ## Solutions
 
@@ -41,3 +41,4 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | 24 | [Print Matrix In Diagonal Pattern](https://www.geeksforgeeks.org/problems/print-matrix-in-diagonal-pattern/1) | Medium | [Solution](Medium/print-matrix-in-diagonal-pattern.java) |
 | 25 | [Bipartite Graph](https://www.geeksforgeeks.org/problems/bipartite-graph/1) | Medium | [Solution](Medium/bipartite-graph.java) |
 | 26 | [M Coloring Problem 1587115620](https://www.geeksforgeeks.org/problems/m-coloring-problem-1587115620/1) | Medium | [Solution](Medium/m-coloring-problem-1587115620.java) |
+| 27 | [Detect Cycle In A Directed Graph](https://www.geeksforgeeks.org/problems/detect-cycle-in-a-directed-graph/1) | Medium | [Solution](Medium/detect-cycle-in-a-directed-graph.java) |
