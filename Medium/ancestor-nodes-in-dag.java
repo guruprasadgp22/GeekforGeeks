@@ -5,33 +5,33 @@ Tags: N/A
 URL: https://www.geeksforgeeks.org/problems/ancestor-nodes-in-dag/1
 */
 
-}
-        }
-        
-        ArrayList<ArrayList<Integer>> res = new ArrayList<>();
-        for(int i=0;i<n;i++) {
-            res.add(new ArrayList<>());
-        }
-        
-        for(int i=0;i<n;i++) {
-            boolean[] visited = new boolean[n];
-            DFS(i, revAdj, visited);
-            
-            for(int j=0;j<n;j++) {
-                if(i!=j && visited[j]) {
-                    res.get(i).add(j);
-                }
-            }
-        }
-        return res;
+ArrayList<TreeSet<Integer>> result = new ArrayList<>();
+    for (int i = 0; i < n; i++) {
+      result.add(new TreeSet<>());
     }
-    
-    private void DFS(int u, ArrayList<ArrayList<Integer>> adj, boolean[] visited) {
-        visited[u] = true;
-        for(int v: adj.get(u)) {
-            if(!visited[v]) {
-                DFS(v, adj, visited);
-            }
-        }
+
+    while (!stack.isEmpty()) {
+      int u = stack.pop();
+
+      for (int v : adj.get(u)) {
+        result.get(v).add(u);
+        result.get(v).addAll(result.get(u));
+      }
     }
-}
+
+    ArrayList<ArrayList<Integer>> res = new ArrayList<>();
+    for (TreeSet<Integer> set : result) {
+      res.add(new ArrayList<>(set));
+    }
+
+    return res;
+  }
+
+  private void DFS(int source, ArrayList<ArrayList<Integer>> adj,
+                   boolean[] visited, Stack<Integer> stack) {
+    visited[source] = true;
+    for (int v : adj.get(source)) {
+      if (!visited[v]) {
+        DFS(v, adj, visited, stack);
+      }
+    }
