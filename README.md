@@ -7,9 +7,9 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | Difficulty | Count |
 |------------|-------|
 | Easy | 7 |
-| Medium | 19 |
+| Medium | 20 |
 | Hard | 3 |
-| **Total** | **29** |
+| **Total** | **30** |
 
 ## Solutions
 
@@ -44,3 +44,4 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | 27 | [Detect Cycle In A Directed Graph](https://www.geeksforgeeks.org/problems/detect-cycle-in-a-directed-graph/1) | Medium | [Solution](Medium/detect-cycle-in-a-directed-graph.java) |
 | 28 | [Strongly Connected Components Kosarajus Algo](https://www.geeksforgeeks.org/problems/strongly-connected-components-kosarajus-algo/1) | Medium | [Solution](Medium/strongly-connected-components-kosarajus-algo.java) |
 | 29 | [Ancestor Nodes In Dag](https://www.geeksforgeeks.org/problems/ancestor-nodes-in-dag/1) | Medium | [Solution](Medium/ancestor-nodes-in-dag.java) |
+| 30 | [Ancestor Nodes In Dag](https://www.geeksforgeeks.org/problems/ancestor-nodes-in-dag/1) | Medium | [Solution](Medium/ancestor-nodes-in-dag.java) |
