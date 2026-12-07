@@ -7,9 +7,9 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | Difficulty | Count |
 |------------|-------|
 | Easy | 7 |
-| Medium | 21 |
+| Medium | 22 |
 | Hard | 3 |
-| **Total** | **31** |
+| **Total** | **32** |
 
 ## Solutions
 
@@ -46,3 +46,4 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | 29 | [Ancestor Nodes In Dag](https://www.geeksforgeeks.org/problems/ancestor-nodes-in-dag/1) | Medium | [Solution](Medium/ancestor-nodes-in-dag.java) |
 | 30 | [Ancestor Nodes In Dag](https://www.geeksforgeeks.org/problems/ancestor-nodes-in-dag/1) | Medium | [Solution](Medium/ancestor-nodes-in-dag.java) |
 | 31 | [Shortest Path With At Most K Nodes](https://www.geeksforgeeks.org/problems/shortest-path-with-at-most-k-nodes/1) | Medium | [Solution](Medium/shortest-path-with-at-most-k-nodes.java) |
+| 32 | [Shortest Path With At Most K Nodes](https://www.geeksforgeeks.org/problems/shortest-path-with-at-most-k-nodes/1) | Medium | [Solution](Medium/shortest-path-with-at-most-k-nodes.java) |
