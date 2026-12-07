@@ -7,9 +7,9 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | Difficulty | Count |
 |------------|-------|
 | Easy | 7 |
-| Medium | 23 |
+| Medium | 24 |
 | Hard | 3 |
-| **Total** | **33** |
+| **Total** | **34** |
 
 ## Solutions
 
@@ -48,3 +48,4 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | 31 | [Shortest Path With At Most K Nodes](https://www.geeksforgeeks.org/problems/shortest-path-with-at-most-k-nodes/1) | Medium | [Solution](Medium/shortest-path-with-at-most-k-nodes.java) |
 | 32 | [Shortest Path With At Most K Nodes](https://www.geeksforgeeks.org/problems/shortest-path-with-at-most-k-nodes/1) | Medium | [Solution](Medium/shortest-path-with-at-most-k-nodes.java) |
 | 33 | [Detect Loop In Linked List](https://www.geeksforgeeks.org/problems/detect-loop-in-linked-list/1) | Medium | [Solution](Medium/detect-loop-in-linked-list.java) |
+| 34 | [Rearrange Linked List In Place](https://www.geeksforgeeks.org/problems/rearrange-linked-list-in-place/1) | Medium | [Solution](Medium/rearrange-linked-list-in-place.java) |
