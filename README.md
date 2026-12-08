@@ -6,10 +6,10 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 
 | Difficulty | Count |
 |------------|-------|
-| Easy | 8 |
+| Easy | 9 |
 | Medium | 26 |
 | Hard | 3 |
-| **Total** | **37** |
+| **Total** | **38** |
 
 ## Solutions
 
@@ -52,3 +52,4 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | 35 | [Minimum Spanning Tree](https://www.geeksforgeeks.org/problems/minimum-spanning-tree/1) | Medium | [Solution](Medium/minimum-spanning-tree.java) |
 | 36 | [Minimum Spanning Tree](https://www.geeksforgeeks.org/problems/minimum-spanning-tree/1) | Medium | [Solution](Medium/minimum-spanning-tree.java) |
 | 37 | [Nth Node From End Of Linked List](https://www.geeksforgeeks.org/problems/nth-node-from-end-of-linked-list/1) | Easy | [Solution](Easy/nth-node-from-end-of-linked-list.java) |
+| 38 | [Maximum Perimeter Of Triangle From Array4322](https://www.geeksforgeeks.org/problems/maximum-perimeter-of-triangle-from-array4322/1) | Easy | [Solution](Easy/maximum-perimeter-of-triangle-from-array4322.java) |
