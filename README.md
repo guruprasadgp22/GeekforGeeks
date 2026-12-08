@@ -6,10 +6,10 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 
 | Difficulty | Count |
 |------------|-------|
-| Easy | 7 |
+| Easy | 8 |
 | Medium | 26 |
 | Hard | 3 |
-| **Total** | **36** |
+| **Total** | **37** |
 
 ## Solutions
 
@@ -51,3 +51,4 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | 34 | [Rearrange Linked List In Place](https://www.geeksforgeeks.org/problems/rearrange-linked-list-in-place/1) | Medium | [Solution](Medium/rearrange-linked-list-in-place.java) |
 | 35 | [Minimum Spanning Tree](https://www.geeksforgeeks.org/problems/minimum-spanning-tree/1) | Medium | [Solution](Medium/minimum-spanning-tree.java) |
 | 36 | [Minimum Spanning Tree](https://www.geeksforgeeks.org/problems/minimum-spanning-tree/1) | Medium | [Solution](Medium/minimum-spanning-tree.java) |
+| 37 | [Nth Node From End Of Linked List](https://www.geeksforgeeks.org/problems/nth-node-from-end-of-linked-list/1) | Easy | [Solution](Easy/nth-node-from-end-of-linked-list.java) |
