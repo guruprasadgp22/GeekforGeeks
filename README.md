@@ -8,8 +8,8 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 |------------|-------|
 | Easy | 9 |
 | Medium | 26 |
-| Hard | 4 |
-| **Total** | **39** |
+| Hard | 5 |
+| **Total** | **40** |
 
 ## Solutions
 
@@ -54,3 +54,4 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | 37 | [Nth Node From End Of Linked List](https://www.geeksforgeeks.org/problems/nth-node-from-end-of-linked-list/1) | Easy | [Solution](Easy/nth-node-from-end-of-linked-list.java) |
 | 38 | [Maximum Perimeter Of Triangle From Array4322](https://www.geeksforgeeks.org/problems/maximum-perimeter-of-triangle-from-array4322/1) | Easy | [Solution](Easy/maximum-perimeter-of-triangle-from-array4322.java) |
 | 39 | [Minimum Weight Cycle](https://www.geeksforgeeks.org/problems/minimum-weight-cycle/1) | Hard | [Solution](Hard/minimum-weight-cycle.java) |
+| 40 | [Shortest Cycle](https://www.geeksforgeeks.org/problems/shortest-cycle/1) | Hard | [Solution](Hard/shortest-cycle.java) |
