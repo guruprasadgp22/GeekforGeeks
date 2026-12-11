@@ -7,9 +7,9 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | Difficulty | Count |
 |------------|-------|
 | Easy | 9 |
-| Medium | 26 |
+| Medium | 27 |
 | Hard | 5 |
-| **Total** | **40** |
+| **Total** | **41** |
 
 ## Solutions
 
@@ -55,3 +55,4 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | 38 | [Maximum Perimeter Of Triangle From Array4322](https://www.geeksforgeeks.org/problems/maximum-perimeter-of-triangle-from-array4322/1) | Easy | [Solution](Easy/maximum-perimeter-of-triangle-from-array4322.java) |
 | 39 | [Minimum Weight Cycle](https://www.geeksforgeeks.org/problems/minimum-weight-cycle/1) | Hard | [Solution](Hard/minimum-weight-cycle.java) |
 | 40 | [Shortest Cycle](https://www.geeksforgeeks.org/problems/shortest-cycle/1) | Hard | [Solution](Hard/shortest-cycle.java) |
+| 41 | [Merge K Sorted Linked Lists](https://www.geeksforgeeks.org/problems/merge-k-sorted-linked-lists/1) | Medium | [Solution](Medium/merge-k-sorted-linked-lists.java) |
