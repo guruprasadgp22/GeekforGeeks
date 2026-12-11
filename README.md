@@ -7,9 +7,9 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | Difficulty | Count |
 |------------|-------|
 | Easy | 9 |
-| Medium | 27 |
+| Medium | 28 |
 | Hard | 5 |
-| **Total** | **41** |
+| **Total** | **42** |
 
 ## Solutions
 
@@ -56,3 +56,4 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | 39 | [Minimum Weight Cycle](https://www.geeksforgeeks.org/problems/minimum-weight-cycle/1) | Hard | [Solution](Hard/minimum-weight-cycle.java) |
 | 40 | [Shortest Cycle](https://www.geeksforgeeks.org/problems/shortest-cycle/1) | Hard | [Solution](Hard/shortest-cycle.java) |
 | 41 | [Merge K Sorted Linked Lists](https://www.geeksforgeeks.org/problems/merge-k-sorted-linked-lists/1) | Medium | [Solution](Medium/merge-k-sorted-linked-lists.java) |
+| 42 | [Diameter Of A Graph](https://www.geeksforgeeks.org/problems/diameter-of-a-graph/1) | Medium | [Solution](Medium/diameter-of-a-graph.java) |
