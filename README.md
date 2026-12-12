@@ -6,10 +6,10 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 
 | Difficulty | Count |
 |------------|-------|
-| Easy | 9 |
+| Easy | 10 |
 | Medium | 29 |
 | Hard | 5 |
-| **Total** | **43** |
+| **Total** | **44** |
 
 ## Solutions
 
@@ -58,3 +58,4 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | 41 | [Merge K Sorted Linked Lists](https://www.geeksforgeeks.org/problems/merge-k-sorted-linked-lists/1) | Medium | [Solution](Medium/merge-k-sorted-linked-lists.java) |
 | 42 | [Diameter Of A Graph](https://www.geeksforgeeks.org/problems/diameter-of-a-graph/1) | Medium | [Solution](Medium/diameter-of-a-graph.java) |
 | 43 | [Minimum Height Roots](https://www.geeksforgeeks.org/problems/minimum-height-roots/1) | Medium | [Solution](Medium/minimum-height-roots.java) |
+| 44 | [Mirror Tree](https://www.geeksforgeeks.org/problems/mirror-tree/1) | Easy | [Solution](Easy/mirror-tree.java) |
