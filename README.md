@@ -6,10 +6,10 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 
 | Difficulty | Count |
 |------------|-------|
-| Easy | 11 |
+| Easy | 12 |
 | Medium | 29 |
 | Hard | 5 |
-| **Total** | **45** |
+| **Total** | **46** |
 
 ## Solutions
 
@@ -60,3 +60,4 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | 43 | [Minimum Height Roots](https://www.geeksforgeeks.org/problems/minimum-height-roots/1) | Medium | [Solution](Medium/minimum-height-roots.java) |
 | 44 | [Mirror Tree](https://www.geeksforgeeks.org/problems/mirror-tree/1) | Easy | [Solution](Easy/mirror-tree.java) |
 | 45 | [Mirror Tree](https://www.geeksforgeeks.org/problems/mirror-tree/1) | Easy | [Solution](Easy/mirror-tree.java) |
+| 46 | [Maximum Depth Of Binary Tree](https://www.geeksforgeeks.org/problems/maximum-depth-of-binary-tree/1) | Easy | [Solution](Easy/maximum-depth-of-binary-tree.java) |
