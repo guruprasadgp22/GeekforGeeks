@@ -8,8 +8,8 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 |------------|-------|
 | Easy | 12 |
 | Medium | 29 |
-| Hard | 5 |
-| **Total** | **46** |
+| Hard | 6 |
+| **Total** | **47** |
 
 ## Solutions
 
@@ -61,3 +61,4 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | 44 | [Mirror Tree](https://www.geeksforgeeks.org/problems/mirror-tree/1) | Easy | [Solution](Easy/mirror-tree.java) |
 | 45 | [Mirror Tree](https://www.geeksforgeeks.org/problems/mirror-tree/1) | Easy | [Solution](Easy/mirror-tree.java) |
 | 46 | [Maximum Depth Of Binary Tree](https://www.geeksforgeeks.org/problems/maximum-depth-of-binary-tree/1) | Easy | [Solution](Easy/maximum-depth-of-binary-tree.java) |
+| 47 | [Length Of Longest Cycle In A Graph](https://www.geeksforgeeks.org/problems/length-of-longest-cycle-in-a-graph/1) | Hard | [Solution](Hard/length-of-longest-cycle-in-a-graph.java) |
