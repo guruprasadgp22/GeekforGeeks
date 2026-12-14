@@ -8,8 +8,8 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 |------------|-------|
 | Easy | 13 |
 | Medium | 31 |
-| Hard | 6 |
-| **Total** | **50** |
+| Hard | 7 |
+| **Total** | **51** |
 
 ## Solutions
 
@@ -65,3 +65,4 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | 48 | [Toeplitz Matrix](https://www.geeksforgeeks.org/problems/toeplitz-matrix/1) | Easy | [Solution](Easy/toeplitz-matrix.java) |
 | 49 | [Find The First Node Of Loop In Linked List  170645](https://www.geeksforgeeks.org/problems/find-the-first-node-of-loop-in-linked-list--170645/1) | Medium | [Solution](Medium/find-the-first-node-of-loop-in-linked-list-170645.java) |
 | 50 | [Coin Change2448](https://www.geeksforgeeks.org/problems/coin-change2448/1) | Medium | [Solution](Medium/coin-change2448.java) |
+| 51 | [Kill Captain America0228](https://www.geeksforgeeks.org/problems/kill-captain-america0228/1) | Hard | [Solution](Hard/kill-captain-america0228.java) |
