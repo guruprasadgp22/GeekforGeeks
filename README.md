@@ -7,9 +7,9 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | Difficulty | Count |
 |------------|-------|
 | Easy | 13 |
-| Medium | 30 |
+| Medium | 31 |
 | Hard | 6 |
-| **Total** | **49** |
+| **Total** | **50** |
 
 ## Solutions
 
@@ -64,3 +64,4 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | 47 | [Length Of Longest Cycle In A Graph](https://www.geeksforgeeks.org/problems/length-of-longest-cycle-in-a-graph/1) | Hard | [Solution](Hard/length-of-longest-cycle-in-a-graph.java) |
 | 48 | [Toeplitz Matrix](https://www.geeksforgeeks.org/problems/toeplitz-matrix/1) | Easy | [Solution](Easy/toeplitz-matrix.java) |
 | 49 | [Find The First Node Of Loop In Linked List  170645](https://www.geeksforgeeks.org/problems/find-the-first-node-of-loop-in-linked-list--170645/1) | Medium | [Solution](Medium/find-the-first-node-of-loop-in-linked-list-170645.java) |
+| 50 | [Coin Change2448](https://www.geeksforgeeks.org/problems/coin-change2448/1) | Medium | [Solution](Medium/coin-change2448.java) |
