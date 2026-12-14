@@ -6,10 +6,10 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 
 | Difficulty | Count |
 |------------|-------|
-| Easy | 12 |
+| Easy | 13 |
 | Medium | 29 |
 | Hard | 6 |
-| **Total** | **47** |
+| **Total** | **48** |
 
 ## Solutions
 
@@ -62,3 +62,4 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | 45 | [Mirror Tree](https://www.geeksforgeeks.org/problems/mirror-tree/1) | Easy | [Solution](Easy/mirror-tree.java) |
 | 46 | [Maximum Depth Of Binary Tree](https://www.geeksforgeeks.org/problems/maximum-depth-of-binary-tree/1) | Easy | [Solution](Easy/maximum-depth-of-binary-tree.java) |
 | 47 | [Length Of Longest Cycle In A Graph](https://www.geeksforgeeks.org/problems/length-of-longest-cycle-in-a-graph/1) | Hard | [Solution](Hard/length-of-longest-cycle-in-a-graph.java) |
+| 48 | [Toeplitz Matrix](https://www.geeksforgeeks.org/problems/toeplitz-matrix/1) | Easy | [Solution](Easy/toeplitz-matrix.java) |
