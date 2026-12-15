@@ -7,9 +7,9 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | Difficulty | Count |
 |------------|-------|
 | Easy | 15 |
-| Medium | 32 |
+| Medium | 33 |
 | Hard | 7 |
-| **Total** | **54** |
+| **Total** | **55** |
 
 ## Solutions
 
@@ -69,3 +69,4 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | 52 | [Depth First Traversal For A Graph](https://www.geeksforgeeks.org/problems/depth-first-traversal-for-a-graph/1) | Easy | [Solution](Easy/depth-first-traversal-for-a-graph.java) |
 | 53 | [Bfs Traversal Of Graph](https://www.geeksforgeeks.org/problems/bfs-traversal-of-graph/1) | Easy | [Solution](Easy/bfs-traversal-of-graph.java) |
 | 54 | [Detect Cycle In An Undirected Graph](https://www.geeksforgeeks.org/problems/detect-cycle-in-an-undirected-graph/1) | Medium | [Solution](Medium/detect-cycle-in-an-undirected-graph.java) |
+| 55 | [Detect Cycle In An Undirected Graph](https://www.geeksforgeeks.org/problems/detect-cycle-in-an-undirected-graph/1) | Medium | [Solution](Medium/detect-cycle-in-an-undirected-graph.java) |
