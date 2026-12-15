@@ -6,10 +6,10 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 
 | Difficulty | Count |
 |------------|-------|
-| Easy | 13 |
+| Easy | 14 |
 | Medium | 31 |
 | Hard | 7 |
-| **Total** | **51** |
+| **Total** | **52** |
 
 ## Solutions
 
@@ -66,3 +66,4 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | 49 | [Find The First Node Of Loop In Linked List  170645](https://www.geeksforgeeks.org/problems/find-the-first-node-of-loop-in-linked-list--170645/1) | Medium | [Solution](Medium/find-the-first-node-of-loop-in-linked-list-170645.java) |
 | 50 | [Coin Change2448](https://www.geeksforgeeks.org/problems/coin-change2448/1) | Medium | [Solution](Medium/coin-change2448.java) |
 | 51 | [Kill Captain America0228](https://www.geeksforgeeks.org/problems/kill-captain-america0228/1) | Hard | [Solution](Hard/kill-captain-america0228.java) |
+| 52 | [Depth First Traversal For A Graph](https://www.geeksforgeeks.org/problems/depth-first-traversal-for-a-graph/1) | Easy | [Solution](Easy/depth-first-traversal-for-a-graph.java) |
