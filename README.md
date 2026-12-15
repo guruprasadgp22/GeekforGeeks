@@ -7,9 +7,9 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | Difficulty | Count |
 |------------|-------|
 | Easy | 15 |
-| Medium | 33 |
+| Medium | 34 |
 | Hard | 7 |
-| **Total** | **55** |
+| **Total** | **56** |
 
 ## Solutions
 
@@ -70,3 +70,4 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | 53 | [Bfs Traversal Of Graph](https://www.geeksforgeeks.org/problems/bfs-traversal-of-graph/1) | Easy | [Solution](Easy/bfs-traversal-of-graph.java) |
 | 54 | [Detect Cycle In An Undirected Graph](https://www.geeksforgeeks.org/problems/detect-cycle-in-an-undirected-graph/1) | Medium | [Solution](Medium/detect-cycle-in-an-undirected-graph.java) |
 | 55 | [Detect Cycle In An Undirected Graph](https://www.geeksforgeeks.org/problems/detect-cycle-in-an-undirected-graph/1) | Medium | [Solution](Medium/detect-cycle-in-an-undirected-graph.java) |
+| 56 | [Level Of Nodes 1587115620](https://www.geeksforgeeks.org/problems/level-of-nodes-1587115620/1) | Medium | [Solution](Medium/level-of-nodes-1587115620.java) |
