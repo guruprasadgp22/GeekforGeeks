@@ -5,7 +5,9 @@ Tags: N/A
 URL: https://www.geeksforgeeks.org/problems/detect-cycle-in-an-undirected-graph/1
 */
 
-int n = adj.size();
+class Solution {
+    public boolean isCycle(ArrayList<ArrayList<Integer>> adj) {
+        int n = adj.size();
         boolean[] visited = new boolean[n];
         
         for(int i=0;i<n;i++) {
@@ -15,19 +17,18 @@ int n = adj.size();
                 }
             }
         }
-        
         return false;
     }
     
-    private boolean DFS(int source, int parent, ArrayList<ArrayList<Integer>> adj, boolean[] visited) {
-        visited[source] = true;
+    private boolean DFS(int u, int parentU, ArrayList<ArrayList<Integer>> adj, boolean[] visited) {
+        visited[u] = true;
         
-        for(int x: adj.get(source)) {
-            if(!visited[x]) {
-                if(DFS(x, source, adj, visited)) {
+        for(int v: adj.get(u)) {
+            if(!visited[v]) {
+                if(DFS(v, u, adj, visited)) {
                     return true;
                 }
-            } else if(parent != x) {
+            } else if(parentU  != v) {
                 return true;
             }
         }
