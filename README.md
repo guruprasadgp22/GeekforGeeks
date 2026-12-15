@@ -6,10 +6,10 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 
 | Difficulty | Count |
 |------------|-------|
-| Easy | 14 |
+| Easy | 15 |
 | Medium | 31 |
 | Hard | 7 |
-| **Total** | **52** |
+| **Total** | **53** |
 
 ## Solutions
 
@@ -67,3 +67,4 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | 50 | [Coin Change2448](https://www.geeksforgeeks.org/problems/coin-change2448/1) | Medium | [Solution](Medium/coin-change2448.java) |
 | 51 | [Kill Captain America0228](https://www.geeksforgeeks.org/problems/kill-captain-america0228/1) | Hard | [Solution](Hard/kill-captain-america0228.java) |
 | 52 | [Depth First Traversal For A Graph](https://www.geeksforgeeks.org/problems/depth-first-traversal-for-a-graph/1) | Easy | [Solution](Easy/depth-first-traversal-for-a-graph.java) |
+| 53 | [Bfs Traversal Of Graph](https://www.geeksforgeeks.org/problems/bfs-traversal-of-graph/1) | Easy | [Solution](Easy/bfs-traversal-of-graph.java) |
