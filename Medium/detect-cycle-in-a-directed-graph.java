@@ -5,13 +5,14 @@ Tags: N/A
 URL: https://www.geeksforgeeks.org/problems/detect-cycle-in-a-directed-graph/1
 */
 
-boolean[] visited = new boolean[n];
+class Solution {
+    public boolean isCyclic(ArrayList<ArrayList<Integer>> adj) {
+        int n = adj.size();
+        boolean[] visited = new boolean[n];
         boolean[] recursive = new boolean[n];
         for(int i=0;i<n;i++) {
-            if(!visited[i]) {
-                if(DFS(i, adj, visited, recursive)) {
-                    return true;
-                }
+            if(!visited[i] && DFS(i, adj, visited, recursive)) {
+                return true;
             }
         }
         return false;
@@ -22,10 +23,8 @@ boolean[] visited = new boolean[n];
         recursive[u] = true;
         
         for(int v: adj.get(u)) {
-            if(!visited[v]) {
-                if(DFS(v, adj, visited, recursive)) {
-                    return true;
-                }
+            if(!visited[v] && DFS(v, adj, visited, recursive)) {
+                return true;
             } else if(recursive[v]) {
                 return true;
             }
