@@ -7,9 +7,9 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | Difficulty | Count |
 |------------|-------|
 | Easy | 15 |
-| Medium | 35 |
+| Medium | 36 |
 | Hard | 8 |
-| **Total** | **58** |
+| **Total** | **59** |
 
 ## Solutions
 
@@ -73,3 +73,4 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | 56 | [Level Of Nodes 1587115620](https://www.geeksforgeeks.org/problems/level-of-nodes-1587115620/1) | Medium | [Solution](Medium/level-of-nodes-1587115620.java) |
 | 57 | [Sorted List To Bst](https://www.geeksforgeeks.org/problems/sorted-list-to-bst/1) | Hard | [Solution](Hard/sorted-list-to-bst.java) |
 | 58 | [Euler Circuit And Path](https://www.geeksforgeeks.org/problems/euler-circuit-and-path/1) | Medium | [Solution](Medium/euler-circuit-and-path.java) |
+| 59 | [Detect Cycle In A Directed Graph](https://www.geeksforgeeks.org/problems/detect-cycle-in-a-directed-graph/1) | Medium | [Solution](Medium/detect-cycle-in-a-directed-graph.java) |
