@@ -8,8 +8,8 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 |------------|-------|
 | Easy | 15 |
 | Medium | 34 |
-| Hard | 7 |
-| **Total** | **56** |
+| Hard | 8 |
+| **Total** | **57** |
 
 ## Solutions
 
@@ -71,3 +71,4 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | 54 | [Detect Cycle In An Undirected Graph](https://www.geeksforgeeks.org/problems/detect-cycle-in-an-undirected-graph/1) | Medium | [Solution](Medium/detect-cycle-in-an-undirected-graph.java) |
 | 55 | [Detect Cycle In An Undirected Graph](https://www.geeksforgeeks.org/problems/detect-cycle-in-an-undirected-graph/1) | Medium | [Solution](Medium/detect-cycle-in-an-undirected-graph.java) |
 | 56 | [Level Of Nodes 1587115620](https://www.geeksforgeeks.org/problems/level-of-nodes-1587115620/1) | Medium | [Solution](Medium/level-of-nodes-1587115620.java) |
+| 57 | [Sorted List To Bst](https://www.geeksforgeeks.org/problems/sorted-list-to-bst/1) | Hard | [Solution](Hard/sorted-list-to-bst.java) |
