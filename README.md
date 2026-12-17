@@ -7,9 +7,9 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | Difficulty | Count |
 |------------|-------|
 | Easy | 15 |
-| Medium | 37 |
+| Medium | 38 |
 | Hard | 8 |
-| **Total** | **60** |
+| **Total** | **61** |
 
 ## Solutions
 
@@ -75,3 +75,4 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | 58 | [Euler Circuit And Path](https://www.geeksforgeeks.org/problems/euler-circuit-and-path/1) | Medium | [Solution](Medium/euler-circuit-and-path.java) |
 | 59 | [Detect Cycle In A Directed Graph](https://www.geeksforgeeks.org/problems/detect-cycle-in-a-directed-graph/1) | Medium | [Solution](Medium/detect-cycle-in-a-directed-graph.java) |
 | 60 | [Topological Sort](https://www.geeksforgeeks.org/problems/topological-sort/1) | Medium | [Solution](Medium/topological-sort.java) |
+| 61 | [Is It A Tree](https://www.geeksforgeeks.org/problems/is-it-a-tree/1) | Medium | [Solution](Medium/is-it-a-tree.java) |
