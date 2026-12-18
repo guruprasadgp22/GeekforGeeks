@@ -7,9 +7,9 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | Difficulty | Count |
 |------------|-------|
 | Easy | 15 |
-| Medium | 38 |
+| Medium | 39 |
 | Hard | 8 |
-| **Total** | **61** |
+| **Total** | **62** |
 
 ## Solutions
 
@@ -76,3 +76,4 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | 59 | [Detect Cycle In A Directed Graph](https://www.geeksforgeeks.org/problems/detect-cycle-in-a-directed-graph/1) | Medium | [Solution](Medium/detect-cycle-in-a-directed-graph.java) |
 | 60 | [Topological Sort](https://www.geeksforgeeks.org/problems/topological-sort/1) | Medium | [Solution](Medium/topological-sort.java) |
 | 61 | [Is It A Tree](https://www.geeksforgeeks.org/problems/is-it-a-tree/1) | Medium | [Solution](Medium/is-it-a-tree.java) |
+| 62 | [Shortest Path In Weighted Undirected Graph](https://www.geeksforgeeks.org/problems/shortest-path-in-weighted-undirected-graph/1) | Medium | [Solution](Medium/shortest-path-in-weighted-undirected-graph.java) |
