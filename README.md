@@ -7,9 +7,9 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | Difficulty | Count |
 |------------|-------|
 | Easy | 15 |
-| Medium | 39 |
+| Medium | 40 |
 | Hard | 8 |
-| **Total** | **62** |
+| **Total** | **63** |
 
 ## Solutions
 
@@ -77,3 +77,4 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | 60 | [Topological Sort](https://www.geeksforgeeks.org/problems/topological-sort/1) | Medium | [Solution](Medium/topological-sort.java) |
 | 61 | [Is It A Tree](https://www.geeksforgeeks.org/problems/is-it-a-tree/1) | Medium | [Solution](Medium/is-it-a-tree.java) |
 | 62 | [Shortest Path In Weighted Undirected Graph](https://www.geeksforgeeks.org/problems/shortest-path-in-weighted-undirected-graph/1) | Medium | [Solution](Medium/shortest-path-in-weighted-undirected-graph.java) |
+| 63 | [Minimize The Heights3351](https://www.geeksforgeeks.org/problems/minimize-the-heights3351/1) | Medium | [Solution](Medium/minimize-the-heights3351.java) |
