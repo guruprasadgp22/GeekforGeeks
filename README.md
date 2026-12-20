@@ -7,9 +7,9 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | Difficulty | Count |
 |------------|-------|
 | Easy | 15 |
-| Medium | 40 |
+| Medium | 41 |
 | Hard | 8 |
-| **Total** | **63** |
+| **Total** | **64** |
 
 ## Solutions
 
@@ -78,3 +78,4 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | 61 | [Is It A Tree](https://www.geeksforgeeks.org/problems/is-it-a-tree/1) | Medium | [Solution](Medium/is-it-a-tree.java) |
 | 62 | [Shortest Path In Weighted Undirected Graph](https://www.geeksforgeeks.org/problems/shortest-path-in-weighted-undirected-graph/1) | Medium | [Solution](Medium/shortest-path-in-weighted-undirected-graph.java) |
 | 63 | [Minimize The Heights3351](https://www.geeksforgeeks.org/problems/minimize-the-heights3351/1) | Medium | [Solution](Medium/minimize-the-heights3351.java) |
+| 64 | [Longest Common Substring1452](https://www.geeksforgeeks.org/problems/longest-common-substring1452/1) | Medium | [Solution](Medium/longest-common-substring1452.java) |
