@@ -6,10 +6,10 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 
 | Difficulty | Count |
 |------------|-------|
-| Easy | 15 |
+| Easy | 16 |
 | Medium | 42 |
 | Hard | 8 |
-| **Total** | **65** |
+| **Total** | **66** |
 
 ## Solutions
 
@@ -80,3 +80,4 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | 63 | [Minimize The Heights3351](https://www.geeksforgeeks.org/problems/minimize-the-heights3351/1) | Medium | [Solution](Medium/minimize-the-heights3351.java) |
 | 64 | [Longest Common Substring1452](https://www.geeksforgeeks.org/problems/longest-common-substring1452/1) | Medium | [Solution](Medium/longest-common-substring1452.java) |
 | 65 | [Longest Common Substring1452](https://www.geeksforgeeks.org/problems/longest-common-substring1452/1) | Medium | [Solution](Medium/longest-common-substring1452.java) |
+| 66 | [Original Array From Prefix Sums](https://www.geeksforgeeks.org/problems/original-array-from-prefix-sums/1) | Easy | [Solution](Easy/original-array-from-prefix-sums.java) |
