@@ -6,10 +6,10 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 
 | Difficulty | Count |
 |------------|-------|
-| Easy | 19 |
+| Easy | 20 |
 | Medium | 44 |
 | Hard | 8 |
-| **Total** | **71** |
+| **Total** | **72** |
 
 ## Solutions
 
@@ -86,3 +86,4 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | 69 | [Sum Of Subarray Minimum](https://www.geeksforgeeks.org/problems/sum-of-subarray-minimum/1) | Medium | [Solution](Medium/sum-of-subarray-minimum.java) |
 | 70 | [Sum Of Subarray Ranges  102202](https://www.geeksforgeeks.org/problems/sum-of-subarray-ranges--102202/1) | Medium | [Solution](Medium/sum-of-subarray-ranges-102202.java) |
 | 71 | [Lexicographically Largest Permutation](https://www.geeksforgeeks.org/problems/lexicographically-largest-permutation/1) | Easy | [Solution](Easy/lexicographically-largest-permutation.java) |
+| 72 | [Lexicographically Largest Permutation](https://www.geeksforgeeks.org/problems/lexicographically-largest-permutation/1) | Easy | [Solution](Easy/lexicographically-largest-permutation.java) |
