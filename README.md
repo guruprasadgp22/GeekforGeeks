@@ -7,9 +7,9 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | Difficulty | Count |
 |------------|-------|
 | Easy | 18 |
-| Medium | 42 |
+| Medium | 43 |
 | Hard | 8 |
-| **Total** | **68** |
+| **Total** | **69** |
 
 ## Solutions
 
@@ -83,3 +83,4 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | 66 | [Original Array From Prefix Sums](https://www.geeksforgeeks.org/problems/original-array-from-prefix-sums/1) | Easy | [Solution](Easy/original-array-from-prefix-sums.java) |
 | 67 | [Original Array From Prefix Sums](https://www.geeksforgeeks.org/problems/original-array-from-prefix-sums/1) | Easy | [Solution](Easy/original-array-from-prefix-sums.java) |
 | 68 | [Total Point Counts From Intervals](https://www.geeksforgeeks.org/problems/total-point-counts-from-intervals/1) | Easy | [Solution](Easy/total-point-counts-from-intervals.java) |
+| 69 | [Sum Of Subarray Minimum](https://www.geeksforgeeks.org/problems/sum-of-subarray-minimum/1) | Medium | [Solution](Medium/sum-of-subarray-minimum.java) |
