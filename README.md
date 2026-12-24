@@ -7,9 +7,9 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | Difficulty | Count |
 |------------|-------|
 | Easy | 21 |
-| Medium | 44 |
+| Medium | 45 |
 | Hard | 8 |
-| **Total** | **73** |
+| **Total** | **74** |
 
 ## Solutions
 
@@ -88,3 +88,4 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | 71 | [Lexicographically Largest Permutation](https://www.geeksforgeeks.org/problems/lexicographically-largest-permutation/1) | Easy | [Solution](Easy/lexicographically-largest-permutation.java) |
 | 72 | [Lexicographically Largest Permutation](https://www.geeksforgeeks.org/problems/lexicographically-largest-permutation/1) | Easy | [Solution](Easy/lexicographically-largest-permutation.java) |
 | 73 | [Number Of Open Doors1552](https://www.geeksforgeeks.org/problems/number-of-open-doors1552/1) | Easy | [Solution](Easy/number-of-open-doors1552.java) |
+| 74 | [Longest Equal Subarray With At Most K Increments](https://www.geeksforgeeks.org/problems/longest-equal-subarray-with-at-most-k-increments/1) | Medium | [Solution](Medium/longest-equal-subarray-with-at-most-k-increments.java) |
