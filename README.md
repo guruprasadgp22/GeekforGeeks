@@ -6,10 +6,10 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 
 | Difficulty | Count |
 |------------|-------|
-| Easy | 24 |
+| Easy | 25 |
 | Medium | 47 |
 | Hard | 8 |
-| **Total** | **79** |
+| **Total** | **80** |
 
 ## Solutions
 
@@ -94,3 +94,4 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | 77 | [Original Array From Prefix Sums](https://www.geeksforgeeks.org/problems/original-array-from-prefix-sums/1) | Easy | [Solution](Easy/original-array-from-prefix-sums.java) |
 | 78 | [Original Array From Prefix Sums](https://www.geeksforgeeks.org/problems/original-array-from-prefix-sums/1) | Easy | [Solution](Easy/original-array-from-prefix-sums.java) |
 | 79 | [Total Point Counts From Intervals](https://www.geeksforgeeks.org/problems/total-point-counts-from-intervals/1) | Easy | [Solution](Easy/total-point-counts-from-intervals.java) |
+| 80 | [Lexicographically Largest Permutation](https://www.geeksforgeeks.org/problems/lexicographically-largest-permutation/1) | Easy | [Solution](Easy/lexicographically-largest-permutation.java) |
