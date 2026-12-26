@@ -5,26 +5,33 @@ Tags: N/A
 URL: https://www.geeksforgeeks.org/problems/nth-term-in-product-of-previous-k-terms-series/1
 */
 
-class Solution {
-    static final long MOD = 1_000_000_007L;
-
-    private long power(long b, long e) {
-        long r = 1; b %= MOD;
-        while (e > 0) { if ((e & 1) == 1) r = r * b % MOD; b = b * b % MOD; e >>= 1; }
-        return r;
-    }
-
-    public int findNthTerm(int n, int[] arr) {
-        int k = arr.length;
-        if (n < k) return (int) (arr[n] % MOD);
-        long[] f = new long[n + 1];
-        long window = 1;                                   // product of the last k terms
-        for (int i = 0; i < k; i++) { f[i] = arr[i] % MOD; window = window * f[i] % MOD; }
-        for (int i = k; i <= n; i++) {
-            f[i] = window;                                 // F(i) = product of previous k terms
-            // slide: add F(i), remove F(i-k)
-            window = window * f[i] % MOD * power(f[i - k], MOD - 2) % MOD;
+dq.addLast((long)ele);
+            n--;
+            if(n == 0) {
+                return (int)product;
+            }
         }
-        return (int) f[n];
+        dq.addLast(product);
+        
+        while(n > 0) {
+            long first = dq.pollFirst();
+            product = product * power(first, MOD -2) % MOD;
+            product = product * dq.peekLast() % MOD;
+            dq.addLast(product);
+            n--;
+        }
+        return dq.peekLast().intValue();
     }
-}
+    
+    private long power(long a, long b) {
+        long r = 1;
+        a %= MOD;
+        
+        while(b > 0) {
+            if((b & 1) == 1) {
+                r = r * a % MOD;
+            }
+            
+            a = a * a % MOD;
+            b >>= 1;
+        }
