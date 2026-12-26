@@ -6,10 +6,10 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 
 | Difficulty | Count |
 |------------|-------|
-| Easy | 23 |
+| Easy | 24 |
 | Medium | 47 |
 | Hard | 8 |
-| **Total** | **78** |
+| **Total** | **79** |
 
 ## Solutions
 
@@ -93,3 +93,4 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | 76 | [Longest Common Substring1452](https://www.geeksforgeeks.org/problems/longest-common-substring1452/1) | Medium | [Solution](Medium/longest-common-substring1452.java) |
 | 77 | [Original Array From Prefix Sums](https://www.geeksforgeeks.org/problems/original-array-from-prefix-sums/1) | Easy | [Solution](Easy/original-array-from-prefix-sums.java) |
 | 78 | [Original Array From Prefix Sums](https://www.geeksforgeeks.org/problems/original-array-from-prefix-sums/1) | Easy | [Solution](Easy/original-array-from-prefix-sums.java) |
+| 79 | [Total Point Counts From Intervals](https://www.geeksforgeeks.org/problems/total-point-counts-from-intervals/1) | Easy | [Solution](Easy/total-point-counts-from-intervals.java) |
