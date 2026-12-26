@@ -7,9 +7,9 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | Difficulty | Count |
 |------------|-------|
 | Easy | 25 |
-| Medium | 50 |
+| Medium | 51 |
 | Hard | 8 |
-| **Total** | **83** |
+| **Total** | **84** |
 
 ## Solutions
 
@@ -98,3 +98,4 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | 81 | [Longest Equal Subarray With At Most K Increments](https://www.geeksforgeeks.org/problems/longest-equal-subarray-with-at-most-k-increments/1) | Medium | [Solution](Medium/longest-equal-subarray-with-at-most-k-increments.java) |
 | 82 | [Nth Term In Product Of Previous K Terms Series](https://www.geeksforgeeks.org/problems/nth-term-in-product-of-previous-k-terms-series/1) | Medium | [Solution](Medium/nth-term-in-product-of-previous-k-terms-series.java) |
 | 83 | [Minimum Deques To Sort An Array](https://www.geeksforgeeks.org/problems/minimum-deques-to-sort-an-array/1) | Medium | [Solution](Medium/minimum-deques-to-sort-an-array.java) |
+| 84 | [Minimum Deques To Sort An Array](https://www.geeksforgeeks.org/problems/minimum-deques-to-sort-an-array/1) | Medium | [Solution](Medium/minimum-deques-to-sort-an-array.java) |
