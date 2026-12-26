@@ -7,9 +7,9 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | Difficulty | Count |
 |------------|-------|
 | Easy | 21 |
-| Medium | 46 |
+| Medium | 47 |
 | Hard | 8 |
-| **Total** | **75** |
+| **Total** | **76** |
 
 ## Solutions
 
@@ -90,3 +90,4 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | 73 | [Number Of Open Doors1552](https://www.geeksforgeeks.org/problems/number-of-open-doors1552/1) | Easy | [Solution](Easy/number-of-open-doors1552.java) |
 | 74 | [Longest Equal Subarray With At Most K Increments](https://www.geeksforgeeks.org/problems/longest-equal-subarray-with-at-most-k-increments/1) | Medium | [Solution](Medium/longest-equal-subarray-with-at-most-k-increments.java) |
 | 75 | [Nth Term In Product Of Previous K Terms Series](https://www.geeksforgeeks.org/problems/nth-term-in-product-of-previous-k-terms-series/1) | Medium | [Solution](Medium/nth-term-in-product-of-previous-k-terms-series.java) |
+| 76 | [Longest Common Substring1452](https://www.geeksforgeeks.org/problems/longest-common-substring1452/1) | Medium | [Solution](Medium/longest-common-substring1452.java) |
