@@ -6,10 +6,10 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 
 | Difficulty | Count |
 |------------|-------|
-| Easy | 22 |
+| Easy | 23 |
 | Medium | 47 |
 | Hard | 8 |
-| **Total** | **77** |
+| **Total** | **78** |
 
 ## Solutions
 
@@ -92,3 +92,4 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | 75 | [Nth Term In Product Of Previous K Terms Series](https://www.geeksforgeeks.org/problems/nth-term-in-product-of-previous-k-terms-series/1) | Medium | [Solution](Medium/nth-term-in-product-of-previous-k-terms-series.java) |
 | 76 | [Longest Common Substring1452](https://www.geeksforgeeks.org/problems/longest-common-substring1452/1) | Medium | [Solution](Medium/longest-common-substring1452.java) |
 | 77 | [Original Array From Prefix Sums](https://www.geeksforgeeks.org/problems/original-array-from-prefix-sums/1) | Easy | [Solution](Easy/original-array-from-prefix-sums.java) |
+| 78 | [Original Array From Prefix Sums](https://www.geeksforgeeks.org/problems/original-array-from-prefix-sums/1) | Easy | [Solution](Easy/original-array-from-prefix-sums.java) |
