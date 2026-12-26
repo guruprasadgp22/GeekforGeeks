@@ -7,11 +7,17 @@ URL: https://www.geeksforgeeks.org/problems/lexicographically-largest-permutatio
 
 class Solution {
     public ArrayList<Integer> largestPermutation(int[] arr) {
-        ArrayDeque<Integer> dq = new ArrayDeque<>();
-        for (int x : arr) {
-            if (dq.isEmpty() || x >= dq.peekFirst()) dq.addFirst(x);   // new front is >= old front
-            else dq.addLast(x);
+        // code here
+        ArrayList<Integer> res = new ArrayList<>();
+        res.add(arr[0]);
+        for(int i=1;i<arr.length;i++) {
+            if(res.getFirst() <= arr[i]) {
+                res.addFirst(arr[i]);
+            } else {
+                res.addLast(arr[i]);
+            }
         }
-        return new ArrayList<>(dq);
+        
+        return res;
     }
 }
