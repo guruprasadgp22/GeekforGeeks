@@ -7,9 +7,9 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | Difficulty | Count |
 |------------|-------|
 | Easy | 25 |
-| Medium | 47 |
+| Medium | 48 |
 | Hard | 8 |
-| **Total** | **80** |
+| **Total** | **81** |
 
 ## Solutions
 
@@ -95,3 +95,4 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | 78 | [Original Array From Prefix Sums](https://www.geeksforgeeks.org/problems/original-array-from-prefix-sums/1) | Easy | [Solution](Easy/original-array-from-prefix-sums.java) |
 | 79 | [Total Point Counts From Intervals](https://www.geeksforgeeks.org/problems/total-point-counts-from-intervals/1) | Easy | [Solution](Easy/total-point-counts-from-intervals.java) |
 | 80 | [Lexicographically Largest Permutation](https://www.geeksforgeeks.org/problems/lexicographically-largest-permutation/1) | Easy | [Solution](Easy/lexicographically-largest-permutation.java) |
+| 81 | [Longest Equal Subarray With At Most K Increments](https://www.geeksforgeeks.org/problems/longest-equal-subarray-with-at-most-k-increments/1) | Medium | [Solution](Medium/longest-equal-subarray-with-at-most-k-increments.java) |
