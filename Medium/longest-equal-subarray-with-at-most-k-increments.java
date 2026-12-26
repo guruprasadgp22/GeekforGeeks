@@ -7,20 +7,32 @@ URL: https://www.geeksforgeeks.org/problems/longest-equal-subarray-with-at-most-
 
 class Solution {
     public int longestEqualK(int[] arr, int k) {
-        int n = arr.length, best = 0, l = 0;
-        long sum = 0;
-        ArrayDeque<Integer> mx = new ArrayDeque<>();            // indices, values decreasing -> front is window max
-        for (int r = 0; r < n; r++) {
-            sum += arr[r];
-            while (!mx.isEmpty() && arr[mx.peekLast()] <= arr[r]) mx.pollLast();
-            mx.addLast(r);
-            while ((long) arr[mx.peekFirst()] * (r - l + 1) - sum > k) {   // cost to raise all to the max
-                sum -= arr[l];
-                if (mx.peekFirst() == l) mx.pollFirst();
-                l++;
+        int n = arr.length;
+        
+        Deque<Integer> dq = new ArrayDeque<>();
+        int left = 0;
+        int res = 0;
+        long currentSum = 0;
+        
+        for(int right = 0; right < n; right++) {
+            currentSum += arr[right];
+            
+            while(!dq.isEmpty() && arr[right] > arr[dq.peekLast()]) {
+                dq.pollLast();
             }
-            best = Math.max(best, r - l + 1);
-        }
-        return best;
-    }
-}
+            dq.addLast(right);
+            
+            while(true) {
+                long actualSum = (long)arr[dq.peekFirst()] * (right - left +1);
+                if(actualSum - currentSum <= k) {
+                    break;
+                }
+                
+                currentSum -= arr[left];
+                if(dq.peekFirst() == left) {
+                    dq.pollFirst();
+                }
+                left++;
+            }
+            
+            res = Math.max(res, right - left + 1);
