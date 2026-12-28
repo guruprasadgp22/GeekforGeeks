@@ -5,34 +5,34 @@ Tags: N/A
 URL: https://www.geeksforgeeks.org/problems/sum-of-subarray-ranges--102202/1
 */
 
-class Solution {
-    int n;
-    public int subarrayRanges(int[] arr) {
-        n = arr.length;
-        int[] NSL = nextSmallestElementLeft(arr);
-        int[] NSR = nextSmallestElementRight(arr);
-        int[] NGL = nextGreatestElementLeft(arr);
-        int[] NGR = nextGreatestElementRight(arr);
-        long totalMin = 0;
-        long totalMax = 0;
-        
-        for(int i=0;i<n;i++) {
-            long leftMin = i - NSL[i];
-            long rightMin = NSR[i] - i;
-            long leftMax = i - NGL[i];
-            long rightMax = NGR[i] - i;
-            totalMin += leftMin * rightMin * arr[i];
-            totalMax += leftMax * rightMax * arr[i];
+} else {
+                while(!stack.isEmpty() && arr[stack.peek()] > arr[i]) {
+                    stack.pop();
+                }
+                res[i] = stack.isEmpty()? n: stack.peek();
+            }
+            stack.add(i);
         }
         
-        return (int)(totalMax - totalMin);
+        return res;
     }
     
-    private int[] nextSmallestElementLeft(int[] arr) {
-        int[] left = new int[n];
+     private int[] ngr(int[] arr){
+        int[] res = new int[n];
         Stack<Integer> stack = new Stack<>();
-        for(int i=0;i<n;i++) {
+        
+        for(int i=n-1;i>=0;i--) {
             if(stack.isEmpty()) {
-                left[i] = -1;
+                res[i] = n;
             } else {
-                while(!stack.isEmpty() && arr[stack.peek()] >= arr[i]) {
+                while(!stack.isEmpty() && arr[stack.peek()] < arr[i]) {
+                    stack.pop();
+                }
+                res[i] = stack.isEmpty()? n: stack.peek();
+            }
+            stack.add(i);
+        }
+        
+        return res;
+    }
+}
