@@ -5,32 +5,34 @@ Tags: N/A
 URL: https://www.geeksforgeeks.org/problems/detect-cycle-in-a-directed-graph/1
 */
 
-class Solution {
-    public boolean isCyclic(ArrayList<ArrayList<Integer>> adj) {
+public boolean isCyclic(ArrayList<ArrayList<Integer>> adj) {
+        // code here
         int n = adj.size();
-        boolean[] visited = new boolean[n];
-        boolean[] recursive = new boolean[n];
+        int[] inDegree = new int[n];
+        for(int u=0;u<n;u++) {
+            for(int v: adj.get(u)) {
+                inDegree[v]++;
+            }
+        }
+        
+        Queue<Integer> queue = new LinkedList<>();
         for(int i=0;i<n;i++) {
-            if(!visited[i] && DFS(i, adj, visited, recursive)) {
-                return true;
-            }
-        }
-        return false;
-    }
-    
-    private boolean DFS(int u, ArrayList<ArrayList<Integer>> adj, boolean[] visited, boolean[] recursive) {
-        visited[u] = true;
-        recursive[u] = true;
-        
-        for(int v: adj.get(u)) {
-            if(!visited[v] && DFS(v, adj, visited, recursive)) {
-                return true;
-            } else if(recursive[v]) {
-                return true;
+            if(inDegree[i] == 0) {
+                queue.add(i);
             }
         }
         
-        recursive[u] = false;
-        return false;
+        int count = 0;
+        while(!queue.isEmpty()) {
+            int u = queue.poll();
+            count++;
+            for(int v: adj.get(u)) {
+                inDegree[v]--;
+                if(inDegree[v] == 0) {
+                    queue.add(v);
+                }
+            }
+        }
+        
+        return count != n;
     }
-}
