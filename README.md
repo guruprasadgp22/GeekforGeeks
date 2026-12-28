@@ -7,9 +7,9 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | Difficulty | Count |
 |------------|-------|
 | Easy | 27 |
-| Medium | 51 |
+| Medium | 52 |
 | Hard | 8 |
-| **Total** | **86** |
+| **Total** | **87** |
 
 ## Solutions
 
@@ -101,3 +101,4 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | 84 | [Minimum Deques To Sort An Array](https://www.geeksforgeeks.org/problems/minimum-deques-to-sort-an-array/1) | Medium | [Solution](Medium/minimum-deques-to-sort-an-array.java) |
 | 85 | [Chocolate Distribution Problem3825](https://www.geeksforgeeks.org/problems/chocolate-distribution-problem3825/1) | Easy | [Solution](Easy/chocolate-distribution-problem3825.java) |
 | 86 | [Lexicographically Largest Bitonic Sequence  104046](https://www.geeksforgeeks.org/problems/lexicographically-largest-bitonic-sequence--104046/1) | Easy | [Solution](Easy/lexicographically-largest-bitonic-sequence-104046.java) |
+| 87 | [Topological Sort](https://www.geeksforgeeks.org/problems/topological-sort/1) | Medium | [Solution](Medium/topological-sort.java) |
