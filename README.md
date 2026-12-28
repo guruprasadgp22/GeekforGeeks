@@ -7,9 +7,9 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | Difficulty | Count |
 |------------|-------|
 | Easy | 27 |
-| Medium | 53 |
+| Medium | 54 |
 | Hard | 8 |
-| **Total** | **88** |
+| **Total** | **89** |
 
 ## Solutions
 
@@ -103,3 +103,4 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | 86 | [Lexicographically Largest Bitonic Sequence  104046](https://www.geeksforgeeks.org/problems/lexicographically-largest-bitonic-sequence--104046/1) | Easy | [Solution](Easy/lexicographically-largest-bitonic-sequence-104046.java) |
 | 87 | [Topological Sort](https://www.geeksforgeeks.org/problems/topological-sort/1) | Medium | [Solution](Medium/topological-sort.java) |
 | 88 | [Detect Cycle In A Directed Graph](https://www.geeksforgeeks.org/problems/detect-cycle-in-a-directed-graph/1) | Medium | [Solution](Medium/detect-cycle-in-a-directed-graph.java) |
+| 89 | [Sum Of Subarray Ranges  102202](https://www.geeksforgeeks.org/problems/sum-of-subarray-ranges--102202/1) | Medium | [Solution](Medium/sum-of-subarray-ranges-102202.java) |
