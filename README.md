@@ -6,10 +6,10 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 
 | Difficulty | Count |
 |------------|-------|
-| Easy | 27 |
+| Easy | 28 |
 | Medium | 54 |
 | Hard | 8 |
-| **Total** | **89** |
+| **Total** | **90** |
 
 ## Solutions
 
@@ -104,3 +104,4 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | 87 | [Topological Sort](https://www.geeksforgeeks.org/problems/topological-sort/1) | Medium | [Solution](Medium/topological-sort.java) |
 | 88 | [Detect Cycle In A Directed Graph](https://www.geeksforgeeks.org/problems/detect-cycle-in-a-directed-graph/1) | Medium | [Solution](Medium/detect-cycle-in-a-directed-graph.java) |
 | 89 | [Sum Of Subarray Ranges  102202](https://www.geeksforgeeks.org/problems/sum-of-subarray-ranges--102202/1) | Medium | [Solution](Medium/sum-of-subarray-ranges-102202.java) |
+| 90 | [Minimum Subsets With Distinct Elements](https://www.geeksforgeeks.org/problems/minimum-subsets-with-distinct-elements/1) | Easy | [Solution](Easy/minimum-subsets-with-distinct-elements.java) |
