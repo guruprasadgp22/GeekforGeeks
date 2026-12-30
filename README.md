@@ -7,9 +7,9 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | Difficulty | Count |
 |------------|-------|
 | Easy | 28 |
-| Medium | 54 |
+| Medium | 55 |
 | Hard | 8 |
-| **Total** | **90** |
+| **Total** | **91** |
 
 ## Solutions
 
@@ -105,3 +105,4 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | 88 | [Detect Cycle In A Directed Graph](https://www.geeksforgeeks.org/problems/detect-cycle-in-a-directed-graph/1) | Medium | [Solution](Medium/detect-cycle-in-a-directed-graph.java) |
 | 89 | [Sum Of Subarray Ranges  102202](https://www.geeksforgeeks.org/problems/sum-of-subarray-ranges--102202/1) | Medium | [Solution](Medium/sum-of-subarray-ranges-102202.java) |
 | 90 | [Minimum Subsets With Distinct Elements](https://www.geeksforgeeks.org/problems/minimum-subsets-with-distinct-elements/1) | Easy | [Solution](Easy/minimum-subsets-with-distinct-elements.java) |
+| 91 | [Bridge And Torch Problem](https://www.geeksforgeeks.org/problems/bridge-and-torch-problem/1) | Medium | [Solution](Medium/bridge-and-torch-problem.java) |
