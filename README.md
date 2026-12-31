@@ -7,9 +7,9 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | Difficulty | Count |
 |------------|-------|
 | Easy | 28 |
-| Medium | 57 |
+| Medium | 58 |
 | Hard | 8 |
-| **Total** | **93** |
+| **Total** | **94** |
 
 ## Solutions
 
@@ -108,3 +108,4 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | 91 | [Bridge And Torch Problem](https://www.geeksforgeeks.org/problems/bridge-and-torch-problem/1) | Medium | [Solution](Medium/bridge-and-torch-problem.java) |
 | 92 | [Bridge And Torch Problem](https://www.geeksforgeeks.org/problems/bridge-and-torch-problem/1) | Medium | [Solution](Medium/bridge-and-torch-problem.java) |
 | 93 | [Card Rotation5834](https://www.geeksforgeeks.org/problems/card-rotation5834/1) | Medium | [Solution](Medium/card-rotation5834.java) |
+| 94 | [Card Rotation5834](https://www.geeksforgeeks.org/problems/card-rotation5834/1) | Medium | [Solution](Medium/card-rotation5834.java) |
