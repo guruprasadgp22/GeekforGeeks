@@ -7,9 +7,9 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | Difficulty | Count |
 |------------|-------|
 | Easy | 28 |
-| Medium | 56 |
+| Medium | 57 |
 | Hard | 8 |
-| **Total** | **92** |
+| **Total** | **93** |
 
 ## Solutions
 
@@ -107,3 +107,4 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | 90 | [Minimum Subsets With Distinct Elements](https://www.geeksforgeeks.org/problems/minimum-subsets-with-distinct-elements/1) | Easy | [Solution](Easy/minimum-subsets-with-distinct-elements.java) |
 | 91 | [Bridge And Torch Problem](https://www.geeksforgeeks.org/problems/bridge-and-torch-problem/1) | Medium | [Solution](Medium/bridge-and-torch-problem.java) |
 | 92 | [Bridge And Torch Problem](https://www.geeksforgeeks.org/problems/bridge-and-torch-problem/1) | Medium | [Solution](Medium/bridge-and-torch-problem.java) |
+| 93 | [Card Rotation5834](https://www.geeksforgeeks.org/problems/card-rotation5834/1) | Medium | [Solution](Medium/card-rotation5834.java) |
