@@ -7,9 +7,9 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | Difficulty | Count |
 |------------|-------|
 | Easy | 28 |
-| Medium | 59 |
+| Medium | 60 |
 | Hard | 8 |
-| **Total** | **95** |
+| **Total** | **96** |
 
 ## Solutions
 
@@ -110,3 +110,4 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | 93 | [Card Rotation5834](https://www.geeksforgeeks.org/problems/card-rotation5834/1) | Medium | [Solution](Medium/card-rotation5834.java) |
 | 94 | [Card Rotation5834](https://www.geeksforgeeks.org/problems/card-rotation5834/1) | Medium | [Solution](Medium/card-rotation5834.java) |
 | 95 | [Split Into Subsequences](https://www.geeksforgeeks.org/problems/split-into-subsequences/1) | Medium | [Solution](Medium/split-into-subsequences.java) |
+| 96 | [Number Of Subarrays With Maximum Values In Given Range5949](https://www.geeksforgeeks.org/problems/number-of-subarrays-with-maximum-values-in-given-range5949/1) | Medium | [Solution](Medium/number-of-subarrays-with-maximum-values-in-given-range5949.java) |
